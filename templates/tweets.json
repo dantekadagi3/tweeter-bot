@@ -1,0 +1,26 @@
+{
+  "templates": [
+    "Hey {username}! Just wanted to say hello and share some thoughts with you today. #Networking",
+    "{username} Hope you're having a great week! Looking forward to your next update. #Community",
+    "Checking in {username}! Always appreciate your insights and perspective. #ThoughtLeadership",
+    "{username} Sending positive vibes your way this week! Keep up the amazing work. #Motivation",
+    "Hello {username}! Your work continues to inspire. Have a wonderful week ahead! #Inspiration",
+    "{username} Just dropping by to say your contributions are valued and noticed. #Appreciation",
+    "Thinking of you {username}! Hope everything is going well on your end. #Connection",
+    "{username} Another week, another opportunity to learn from your expertise. #Growth",
+    "Hey {username}! Wanted to reach out and share some positivity with you today. #GoodVibes",
+    "{username} Your dedication and hard work don't go unnoticed. Keep shining! #Success"
+  ],
+  "hashtags": [
+    "#Networking",
+    "#Community",
+    "#ThoughtLeadership",
+    "#Motivation",
+    "#Inspiration",
+    "#Appreciation",
+    "#Connection",
+    "#Growth",
+    "#GoodVibes",
+    "#Success"
+  ]
+}
